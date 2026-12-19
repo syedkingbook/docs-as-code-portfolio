@@ -1,0 +1,19 @@
+name: Documentation Request
+description: Request a new guide or report an outdated doc
+title: "[Docs]: "
+labels: ["documentation"]
+body:
+  - type: input
+    id: feature
+    attributes:
+      label: Related Feature or PR
+      placeholder: e.g., PR #42 or OAuth 2.0 Endpoint
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What needs to change?
+      description: Summarize the user impact and technical details.
+    validations:
+      required: true

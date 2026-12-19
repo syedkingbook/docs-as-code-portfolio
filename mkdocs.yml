@@ -1,0 +1,6 @@
+site_name: CloudSync API Docs
+theme:
+  name: material
+nav:
+  - Home: index.md
+  - Authentication: auth.md
