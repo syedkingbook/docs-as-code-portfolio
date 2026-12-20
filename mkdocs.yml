@@ -5,3 +5,4 @@ nav:
   - Home: index.md
   - Authentication: auth.md
   - Webhooks: webhooks.md
+  - SDKs: sdks.md
