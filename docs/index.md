@@ -1,3 +1,3 @@
 # Welcome to CloudSync API
 
-Use the CloudSync v2 REST API to sync files across devices.
+Use the CloudSync Enterprise API to manage webhooks and backups.
