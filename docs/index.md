@@ -1,3 +1,3 @@
 # Welcome to CloudSync API
 
-Use the CloudSync REST API to sync files, manage webhooks, and automate backups.
+Use the CloudSync Enterprise API to manage webhooks and backups.
