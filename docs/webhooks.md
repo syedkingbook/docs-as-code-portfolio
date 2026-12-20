@@ -1,3 +1,3 @@
 # Webhooks
 
-Configure webhook endpoints to receive real-time event notifications..
+Configure webhook endpoints to receive real-time event notifications.
